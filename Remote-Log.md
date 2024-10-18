@@ -94,6 +94,8 @@ sudo systemctl status rsyslog
 ```sh
 # contoh saya akan menyimpan log system,info,account
 /system logging add topics="system,info,account" action=rsyslog
+/system logging add topics="hotspot,info,debug" prefix="->" action=rsyslog
+/system logging add topics="pppoe,ppp,info,account" prefix="->" action=rsyslog
 ```
 ## Mengecek log
 ```sh
