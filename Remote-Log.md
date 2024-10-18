@@ -93,7 +93,7 @@ sudo systemctl status rsyslog
 #### Tambahkan topic untuk log
 ```sh
 # contoh saya akan menyimpan log system,info,account
-/system logging add topics="system,info,account" action=remote
+/system logging add topics="system,info,account" action=rsyslog
 ```
 ## Mengecek log
 ```sh
