@@ -146,3 +146,10 @@ Jika Anda ingin memaksa logrotate untuk melakukan rotasi secara manual untuk pen
 ```sh
 sudo logrotate -f /etc/logrotate.d/mikrotik
 ```
+## Memastikan `logrotate` Berjalan Otomatis
+Secara default, `logrotate` dijalankan otomatis setiap hari oleh cron di sistem Anda. Pastikan bahwa cron job untuk `logrotate` diaktifkan dengan memeriksa file:
+
+```sh
+cat /etc/cron.daily/logrotate
+
+```
